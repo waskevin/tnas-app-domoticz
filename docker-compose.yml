@@ -1,9 +1,6 @@
 services:
   domoticz:
-    image: 
-linuxserver/domoticz
-:
-2023.2.20231129
+    image: linuxserver/domoticz:2023.2.20231129
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
