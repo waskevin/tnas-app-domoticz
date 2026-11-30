@@ -4,3 +4,11 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+      PUID: ${PUID:-1000}
+      PGID: ${PGID:-1000}
+    ports:
+      - "10046:8080"
+      - "16144:6144"
+      - "11443:1443"
+    volumes:
+      - ./config:/config
